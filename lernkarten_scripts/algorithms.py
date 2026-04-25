@@ -365,8 +365,8 @@ OLL: list[AlgorithmConfig] = [
     # Lightning Bolts
     OLLAlgorithmConfig("B1 - 7", 3, Algorithm("r U R' U R U2 r'")),
     OLLAlgorithmConfig("B2 - 8", 3, Algorithm("r' U' R U' R' U2 r")),
-    OLLAlgorithmConfig("B3 - 11", 3, Algorithm("r' (R2 U R' U R U2 R') U M'")),
-    OLLAlgorithmConfig("B4 - 12", 3, Algorithm("M' (R' U' R U' R' U2 R) U' M")),
+    OLLAlgorithmConfig("B3 - 11", 3, Algorithm("r' (R2 U R' U R U2 R') U r R'")),
+    OLLAlgorithmConfig("B4 - 12", 3, Algorithm("r R2 U' R U' R' U2 R) U' r' R")),
     OLLAlgorithmConfig("B5 - 39", 3, Algorithm("(L F')(L' U' L U) F U' L'")),
     OLLAlgorithmConfig("B6 - 40", 3, Algorithm("(R' F)(R U R' U') F' U R")),
     # No Edges Flipped Correctly
@@ -379,7 +379,7 @@ OLL: list[AlgorithmConfig] = [
     ),
     OLLAlgorithmConfig("O6 - 18", 3, Algorithm("r U R' U R U2 r2 U' R U' R' U2 r")),
     OLLAlgorithmConfig("O7 - 19", 3, Algorithm("r' U2 R U R' U r2 U2 R' U' R U' r'")),
-    OLLAlgorithmConfig("O8 - 20", 3, Algorithm("M U (R U R' U') M2 (U R U' r')")),
+    OLLAlgorithmConfig("O8 - 20", 3, Algorithm("r'R U (R U R' U') M2 (U R U' r')")),
 ]
 
 TWO_LOOK_OLL: list[AlgorithmConfig] = [
